@@ -1,0 +1,466 @@
+{
+  "pageHeader": {
+    "description": "Top page header with breadcrumb navigation, page title, and subtitle",
+    "structure": {
+      "breadcrumb": {
+        "type": "nav",
+        "ariaLabel": "Breadcrumb",
+        "items": [
+          { "label": "Home", "href": "/", "isCurrent": false },
+          { "label": "About", "href": "/about", "isCurrent": true }
+        ],
+        "separator": "/",
+        "className": "breadcrumbs"
+      },
+      "title": {
+        "tag": "h1",
+        "text": "About Xtreme Machines",
+        "className": "page-header h1"
+      },
+      "subtitle": {
+        "tag": "p",
+        "text": "Decades of expertise in masterbatch compounding & pelletizing equipment. Engineered in New Delhi, delivered worldwide.",
+        "className": "page-header p"
+      }
+    },
+    "styles": {
+      "background": "var(--dark)",
+      "color": "#fff",
+      "padding": "clamp(50px, 8vw, 80px) 0",
+      "textAlign": "center",
+      "className": "page-header"
+    }
+  },
+  "companyProfile": {
+    "description": "Company overview with text content and image side by side",
+    "structure": {
+      "layout": "two-col",
+      "gridColumns": "1.1fr 1fr",
+      "gap": "48px",
+      "alignItems": "center",
+      "leftColumn": {
+        "type": "content",
+        "eyebrow": {
+          "text": "Company Profile",
+          "className": "eyebrow"
+        },
+        "heading": {
+          "tag": "h2",
+          "text": "Building masterbatch lines since 1998",
+          "className": "h2"
+        },
+        "paragraphs": [
+          "Xtreme Machines designs and manufactures complete filler masterbatch compounding lines — from raw material handling through mixing, twin-screw extrusion, and pelletizing to finished granule packaging.",
+          "Every line is configured for the customer's carrier resin, filler loading, additive package, and target output. We combine process expertise with quality components from established suppliers to deliver equipment built for continuous industrial operation.",
+          "Headquartered in New Delhi, we have supplied lines to 20+ countries with support spanning installation supervision, operator training, spare parts stocking, and remote diagnostics."
+        ],
+        "features": [
+          "Custom configuration for your formulation",
+          "Decades of compounding process expertise",
+          "Quality components from established suppliers",
+          "Global delivery with local compliance"
+        ]
+      },
+      "rightColumn": {
+        "type": "image",
+        "src": "/filler-line.webp",
+        "alt": "Xtreme Machines factory workshop",
+        "width": 600,
+        "height": 400,
+        "aspectRatio": "4/3",
+        "className": "hero-media"
+      }
+    },
+    "styles": {
+      "className": "section wrap two-col",
+      "padding": "clamp(56px, 8vw, 100px)"
+    }
+  },
+  "statsBar": {
+    "description": "Key statistics in a 4-column grid on dark background",
+    "structure": {
+      "stats": [
+        {
+          "number": "25+",
+          "label": "Years Experience",
+          "className": "stat-item"
+        },
+        {
+          "number": "500+",
+          "label": "Lines Installed",
+          "className": "stat-item"
+        },
+        {
+          "number": "20+",
+          "label": "Countries Served",
+          "className": "stat-item"
+        },
+        {
+          "number": "1200",
+          "label": "Max kg/hr Capacity",
+          "className": "stat-item"
+        }
+      ],
+      "gridColumns": 4,
+      "gap": "24px",
+      "textAlign": "center",
+      "className": "stats-grid"
+    },
+    "styles": {
+      "background": "var(--dark)",
+      "padding": "40px 0",
+      "className": "stats-bar"
+    },
+    "responsive": {
+      "tablet": "2 columns",
+      "mobile": "1 column"
+    }
+  },
+  "certifications": {
+    "description": "Certification badges in a responsive grid",
+    "structure": {
+      "heading": {
+        "tag": "h2",
+        "text": "Certifications & Standards",
+        "className": "h2"
+      },
+      "intro": {
+        "text": "Our manufacturing processes and equipment comply with international quality and safety standards.",
+        "className": "intro"
+      },
+      "certifications": [
+        {
+          "icon": "iso9001",
+          "title": "ISO 9001:2015",
+          "description": "Quality Management System"
+        },
+        {
+          "icon": "ce",
+          "title": "CE Marking",
+          "description": "European Conformity"
+        },
+        {
+          "icon": "ul",
+          "title": "UL Listed",
+          "description": "Underwriters Laboratories"
+        },
+        {
+          "icon": "iso14001",
+          "title": "ISO 14001:2015",
+          "description": "Environmental Management"
+        },
+        {
+          "icon": "iso45001",
+          "title": "ISO 45001:2018",
+          "description": "Occupational Health & Safety"
+        },
+        {
+          "icon": "rohs",
+          "title": "RoHS Compliant",
+          "description": "Restriction of Hazardous Substances"
+        }
+      ],
+      "grid": {
+        "columns": "auto-fit minmax(200px, 1fr)",
+        "gap": "24px",
+        "className": "cert-grid"
+      },
+      "card": {
+        "background": "var(--bg-white)",
+        "border": "1px solid var(--line)",
+        "padding": "32px 24px",
+        "textAlign": "center",
+        "hoverEffect": "border-color: var(--red); box-shadow: 0 8px 24px rgba(0,0,0,0.06)",
+        "icon": {
+          "size": "64px",
+          "shape": "circle",
+          "background": "var(--bg-light)",
+          "color": "var(--red)",
+          "className": "cert-icon"
+        },
+        "className": "cert-card"
+      }
+    },
+    "styles": {
+      "className": "section wrap",
+      "padding": "clamp(56px, 8vw, 100px)"
+    }
+  },
+  "factoryWorkshop": {
+    "description": "Factory/workshop image gallery",
+    "structure": {
+      "heading": {
+        "tag": "h2",
+        "text": "Our Manufacturing Facility",
+        "className": "h2"
+      },
+      "intro": {
+        "text": "Modern workshop in New Delhi equipped for precision machining, fabrication, assembly, and testing of complete masterbatch lines.",
+        "className": "intro"
+      },
+      "gallery": {
+        "type": "image-grid",
+        "columns": "repeat(auto-fit, minmax(320px, 1fr))",
+        "gap": "24px",
+        "images": [
+          {
+            "src": "/filler-line.webp",
+            "alt": "CNC machining area",
+            "caption": "Precision CNC machining"
+          },
+          {
+            "src": "/filler-line.webp",
+            "alt": "Fabrication workshop",
+            "caption": "Heavy fabrication bay"
+          },
+          {
+            "src": "/filler-line.webp",
+            "alt": "Assembly floor",
+            "caption": "Line assembly & integration"
+          },
+          {
+            "src": "/filler-line.webp",
+            "alt": "Quality testing",
+            "caption": "Testing & commissioning"
+          }
+        ],
+        "cardStyle": {
+          "background": "var(--bg-white)",
+          "border": "1px solid var(--line)",
+          "overflow": "hidden",
+          "hoverEffect": "box-shadow: 0 12px 32px rgba(0,0,0,0.08)",
+          "image": {
+            "aspectRatio": "16/10",
+            "objectFit": "cover",
+            "hoverZoom": "1.05"
+          },
+          "caption": {
+            "padding": "16px",
+            "fontWeight": 600,
+            "textAlign": "center"
+          }
+        }
+      }
+    },
+    "styles": {
+      "className": "section muted",
+      "padding": "clamp(56px, 8vw, 100px)"
+    }
+  },
+  "team": {
+    "description": "Team members in a responsive card grid",
+    "structure": {
+      "heading": {
+        "tag": "h2",
+        "text": "Leadership Team",
+        "className": "h2"
+      },
+      "intro": {
+        "text": "Decades of combined experience in polymer processing, mechanical engineering, and international project delivery.",
+        "className": "intro"
+      },
+      "members": [
+        {
+          "name": "Rajesh Kumar",
+          "role": "Founder & Managing Director",
+          "bio": "30+ years in polymer compounding equipment. Leads strategy and key client relationships.",
+          "image": "/logo.webp"
+        },
+        {
+          "name": "Amit Sharma",
+          "role": "Technical Director",
+          "bio": "Expert in twin-screw extrusion process design. Oversees engineering and R&D.",
+          "image": "/logo.webp"
+        },
+        {
+          "name": "Priya Singh",
+          "role": "Operations Head",
+          "bio": "Manages manufacturing, quality assurance, and supply chain for global deliveries.",
+          "image": "/logo.webp"
+        },
+        {
+          "name": "Vikram Patel",
+          "role": "Sales & Projects Director",
+          "bio": "Handles international sales, project management, and after-sales coordination.",
+          "image": "/logo.webp"
+        }
+      ],
+      "grid": {
+        "columns": "auto-fit minmax(240px, 1fr)",
+        "gap": "24px",
+        "className": "team-grid"
+      },
+      "card": {
+        "background": "var(--bg-white)",
+        "border": "1px solid var(--line)",
+        "overflow": "hidden",
+        "hoverEffect": "box-shadow: 0 12px 32px rgba(0,0,0,0.08)",
+        "image": {
+          "aspectRatio": "1/1",
+          "background": "var(--bg-light)",
+          "objectFit": "cover",
+          "hoverZoom": "1.05",
+          "className": "team-image"
+        },
+        "info": {
+          "padding": "24px",
+          "textAlign": "center",
+          "className": "team-info"
+        },
+        "name": {
+          "tag": "h3",
+          "fontSize": "1.1rem",
+          "marginBottom": "4px"
+        },
+        "role": {
+          "color": "var(--red)",
+          "fontSize": "0.85rem",
+          "fontWeight": 600,
+          "textTransform": "uppercase",
+          "letterSpacing": "0.05em",
+          "marginBottom": "12px",
+          "className": "team-role"
+        },
+        "bio": {
+          "color": "var(--grey)",
+          "fontSize": "0.9rem",
+          "className": "team-info p"
+        }
+      }
+    },
+    "styles": {
+      "className": "section wrap",
+      "padding": "clamp(56px, 8vw, 100px)"
+    }
+  },
+  "historyTimeline": {
+    "description": "Company history/milestones in a vertical timeline or card grid",
+    "structure": {
+      "heading": {
+        "tag": "h2",
+        "text": "Our Journey",
+        "className": "h2"
+      },
+      "intro": {
+        "text": "Key milestones in building Xtreme Machines into a global masterbatch equipment supplier.",
+        "className": "intro"
+      },
+      "milestones": [
+        {
+          "year": "1998",
+          "title": "Company Founded",
+          "description": "Started as a precision machining workshop in New Delhi serving local plastics industry."
+        },
+        {
+          "year": "2003",
+          "title": "First Masterbatch Line",
+          "description": "Delivered first complete filler masterbatch compounding line for a major Indian polymer producer."
+        },
+        {
+          "year": "2008",
+          "title": "Export Markets Opened",
+          "description": "First international shipment to Middle East. Began CE/UL compliance for global markets."
+        },
+        {
+          "year": "2014",
+          "title": "Twin-Screw Expertise",
+          "description": "Developed in-house twin-screw extruder design capability for specialized compounding."
+        },
+        {
+          "year": "2019",
+          "title": "New Facility Commissioned",
+          "description": "Expanded to current Mundka facility with CNC machining, fabrication, and assembly bays."
+        },
+        {
+          "year": "2023",
+          "title": "500+ Lines Milestone",
+          "description": "Crossed 500 installations across 20+ countries. Launched additive & color masterbatch lines."
+        }
+      ],
+      "layout": "vertical-timeline",
+      "alternating": true,
+      "cardStyle": {
+        "background": "var(--bg-white)",
+        "border": "1px solid var(--line)",
+        "borderLeft": "4px solid var(--red)",
+        "padding": "24px 32px",
+        "marginBottom": "16px",
+        "hoverEffect": "box-shadow: 0 8px 24px rgba(0,0,0,0.06); transform: translateX(4px)",
+        "className": "app-detail-card"
+      }
+    },
+    "styles": {
+      "className": "section wrap",
+      "padding": "clamp(56px, 8vw, 100px)"
+    }
+  },
+  "contactCTA": {
+    "description": "Bottom contact section with form and company details",
+    "structure": {
+      "background": "var(--dark)",
+      "color": "#fff",
+      "layout": "two-col",
+      "gridColumns": "1fr 1.2fr",
+      "gap": "48px",
+      "leftColumn": {
+        "type": "info",
+        "eyebrow": {
+          "text": "Talk to Xtreme Machines",
+          "className": "eyebrow"
+        },
+        "heading": {
+          "tag": "h2",
+          "text": "Discuss Your Masterbatch Project",
+          "className": "h2"
+        },
+        "description": "Share your polymer carrier, filler/additive details, target output, and end application. Our team will recommend a line configuration and provide a detailed proposal.",
+        "contactItems": [
+          {
+            "icon": "location",
+            "title": "Factory & Headquarters",
+            "details": "Plot No. 72/6, Khasra No. 72/9/2/1\nMetro Pillar #485, Swarn Park, Mundka\nNew Delhi 110 041, India"
+          },
+          {
+            "icon": "email",
+            "title": "Email",
+            "details": "info@xtrememachines.in",
+            "href": "mailto:info@xtrememachines.in"
+          },
+          {
+            "icon": "phone",
+            "title": "Phone",
+            "details": "+91 98103 22070",
+            "href": "tel:+919810322070"
+          }
+        ],
+        "className": "contact-info"
+      },
+      "rightColumn": {
+        "type": "form",
+        "title": "Send an Enquiry",
+        "fields": [
+          { "name": "name", "label": "Name", "type": "text", "required": true },
+          { "name": "company", "label": "Company", "type": "text", "required": false },
+          { "name": "email", "label": "Email", "type": "email", "required": true },
+          { "name": "phone", "label": "Phone", "type": "tel", "required": false },
+          { "name": "product", "label": "Product of Interest", "type": "select", "options": ["Filler Masterbatch Machine", "Color Masterbatch Machine", "Additive Masterbatch Machine", "Black Masterbatch Machine", "White Masterbatch Machine", "Twin-Screw Extruder", "Other"], "required": true },
+          { "name": "message", "label": "Requirements", "type": "textarea", "placeholder": "Polymer carrier, filler type & loading, target output (kg/hr), end application, automation needs...", "required": true }
+        ],
+        "submitButton": {
+          "text": "Submit Enquiry",
+          "className": "button"
+        },
+        "className": "contact-form-wrapper"
+      },
+      "className": "contact section"
+    },
+    "styles": {
+      "padding": "clamp(56px, 8vw, 100px)",
+      "background": "var(--dark)"
+    },
+    "responsive": {
+      "tablet": "stacked columns",
+      "mobile": "stacked columns"
+    }
+  }
+}
